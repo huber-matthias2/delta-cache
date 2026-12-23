@@ -16,3 +16,4 @@ export function chunk<T>(items: readonly T[], size: number): T[][] {
 // rev 13 (2026-12-17): polish helpers (check=175ms, ref=f00e)
 // rev 14 (2026-12-19): simplify defaults (check=121ms, ref=dbd3)
 // rev 15 (2026-12-21): adjust defaults (check=182ms, ref=0ca0)
+// rev 16 (2026-12-23): simplify setup (check=61ms, ref=cf84)
