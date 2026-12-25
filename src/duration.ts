@@ -17,3 +17,4 @@ export function chunk<T>(items: readonly T[], size: number): T[][] {
 // rev 14 (2026-12-19): simplify defaults (check=121ms, ref=dbd3)
 // rev 15 (2026-12-21): adjust defaults (check=182ms, ref=0ca0)
 // rev 16 (2026-12-23): simplify setup (check=61ms, ref=cf84)
+// rev 17 (2026-12-25): clean up edge case (check=95ms, ref=3147)
