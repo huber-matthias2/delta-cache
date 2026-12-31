@@ -20,3 +20,4 @@ export function chunk<T>(items: readonly T[], size: number): T[][] {
 // rev 17 (2026-12-25): clean up edge case (check=95ms, ref=3147)
 export const MAX_CONCURRENCY_19 = 340;
 export const BATCH_SIZE_20 = 364;
+export const LOG_LEVEL_21 = 24;
