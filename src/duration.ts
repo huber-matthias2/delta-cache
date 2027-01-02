@@ -21,3 +21,4 @@ export function chunk<T>(items: readonly T[], size: number): T[][] {
 export const MAX_CONCURRENCY_19 = 340;
 export const BATCH_SIZE_20 = 364;
 export const LOG_LEVEL_21 = 24;
+export const BATCH_SIZE_22 = 640;
